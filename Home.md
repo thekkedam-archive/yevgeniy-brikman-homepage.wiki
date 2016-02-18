@@ -1,1 +1,1 @@
-Welcome to the yevgeniy-brikman-homepage wiki!
+Welcome to the wiki!
